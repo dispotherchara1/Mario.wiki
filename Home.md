@@ -1,4 +1,18 @@
 <!-- Welcome to the Mario wiki! -->
+<!-- Welcome to the Mario wiki! -->
+<font size="5">
+タイトル：中華大冒険<br>
+主人公：朴槿恵《パククネ》<br>
+あらすじ<br>
+</font>
+
+
+
+
+
+
+
+
 <font size="3">ステージが変わるたびに固定するスクロールを変更する？<br>
 例　ステージ１横スク<br>
   　ステージ２縦スク<br>
