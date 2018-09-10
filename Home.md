@@ -1,7 +1,7 @@
 <!-- Welcome to the Mario wiki! -->
 <!-- Welcome to the Mario wiki! -->
 <body>
-<font size="5">タイトル：中華大冒険</font><br>
+<h2>タイトル：中華大冒険</h><br>
 主人公：朴槿恵《パククネ》<br>
 あらすじ<br></body>
 
